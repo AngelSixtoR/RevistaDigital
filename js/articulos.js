@@ -132,4 +132,14 @@ const ARTICULOS = [
     titulo: "Inteligencia Artificial y Lenguaje: de los LLMs a la búsqueda inteligente",
     resumen: "NLP, LLMs, embeddings, búsqueda vectorial y RAG: cómo se combinan y qué límites tienen."
   },
+  {
+    href: "articulos/articulo-4.html",
+    portada: "DATA · CD",
+    clasePortada: "portada-4",
+    imagen: "portadas/portada4.png",
+    categoria: "Ciencia de Datos",
+    fecha: "11 · 2026",
+    titulo: "Ciencia de Datos: de los datos al conocimiento",
+    resumen: "Pilares, ciclo de vida de los datos, relación con la IA y ética: cómo se convierte la información en conocimiento útil."
+  },
 ];

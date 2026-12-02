@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- Google Tag Manager -->
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5WLS67NW"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <!-- End Google Tag Manager -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Artículo sobre Ciencia de Datos y su relación con la Inteligencia Artificial - Revista IA">
+  <title>Ciencia de Datos: de los datos al conocimiento — Revista IA</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="../assets/img/logo.svg">
+  <link rel="stylesheet" href="../css/styles.css">
+  <link rel="stylesheet" href="../css/revista.css">
+  <link rel="stylesheet" href="../css/calificaciones.css">
+
+  <!-- Estilos exclusivos del Artículo 2 -->
+  <style>
+    body.art-4 { --accent: #a78bfa; }
+
+    /* Tablas */
+    .art-4 .tabla-datos {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0.6rem 0 0.9rem;
+      font-size: 0.78em;
+    }
+    .art-4 .tabla-datos th,
+    .art-4 .tabla-datos td {
+      border: 1px solid var(--border);
+      padding: 0.35rem 0.5rem;
+      text-align: left;
+      vertical-align: top;
+    }
+    .art-4 .tabla-datos th {
+      background: rgba(167, 139, 250, 0.12);
+      color: var(--accent);
+      font-family: var(--font-heading);
+    }
+
+    /* Ciclo de vida de los datos (pasos numerados) */
+    .art-4 .ciclo { list-style: none; counter-reset: paso; margin: 0.5rem 0 1rem; padding: 0; }
+    .art-4 .ciclo li {
+      counter-increment: paso;
+      position: relative;
+      padding: 0 0 0.5rem 2.1rem;
+      margin: 0;
+    }
+    .art-4 .ciclo li::before {
+      content: counter(paso);
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 1.45rem;
+      height: 1.45rem;
+      border-radius: 50%;
+      background: rgba(167, 139, 250, 0.15);
+      border: 2px solid var(--accent);
+      color: var(--accent);
+      font-family: var(--font-heading);
+      font-size: 0.72rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 0 8px rgba(167, 139, 250, 0.4);
+    }
+    .art-4 .ciclo li strong { color: var(--accent); font-family: var(--font-heading); }
+
+    /* Sectores de aplicación */
+    .art-4 .sectores {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.5rem;
+      margin: 0.6rem 0 0.9rem;
+    }
+    .art-4 .sector {
+      border: 1px solid rgba(167, 139, 250, 0.3);
+      border-radius: 10px;
+      padding: 0.5rem 0.6rem;
+      font-size: 0.8em;
+      background: rgba(167, 139, 250, 0.06);
+    }
+    .art-4 .sector strong {
+      display: block;
+      color: var(--accent);
+      font-family: var(--font-heading);
+    }
+
+    /* Referencias */
+    .art-4 .refs { font-size: 0.74em; padding-left: 1.1rem; }
+    .art-4 .refs li { margin-bottom: 0.35rem; }
+  </style>
+</head>
+<body class="art-4">
+
+  <header class="navbar">
+    <div class="contenedor">
+      <a href="../index.html" class="logo">
+        <span class="logo-mark">IA</span>
+        Revista<span>IA</span>
+      </a>
+      <button class="nav-toggle" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="../index.html">Inicio</a></li>
+          <li><a href="../index.html#articulos">Artículos</a></li>
+          <li><a href="../index.html#nosotros">Nosotros</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="lector">
+    <div class="lector-barra">
+      <a class="lector-volver" href="../index.html#articulos">← Volver</a>
+      <span class="lector-titulo">Ciencia de Datos: de los datos al conocimiento</span>
+      <span class="lector-contador" id="contador">Portada</span>
+    </div>
+
+    <div class="zona-revista">
+      <button class="lector-flecha prev" aria-label="Página anterior">‹</button>
+
+      <div id="revista" class="revista">
+
+        <!-- PORTADA -->
+        <div class="pagina portada-revista" data-density="hard" style="--c1:#8b5cf6; --c2:#ec4899;">
+          <span class="portada-sello">Revista IA · Ciencia de Datos</span>
+          <h1>Ciencia de Datos: de los datos al conocimiento</h1>
+          <p class="portada-autor">Por: Diego Cesar Hernández Morales y Aldo Ali Morales Rodríguez</p>
+          <span class="portada-fecha">Noviembre 2026 · Matemáticas Aplicadas y Computación, UNAM</span>
+          <span class="portada-hint">La revista se abrirá…</span>
+        </div>
+
+        <!-- PÁGINA 1: Introducción -->
+        <div class="pagina">
+          <span class="etiqueta">Introducción</span>
+          <h2>Datos por todas partes</h2>
+          <p>Cada día se generan enormes cantidades de datos en dispositivos, redes sociales, sensores y empresas. Pero acumularlos no basta: hay que organizarlos, analizarlos e interpretarlos.</p>
+          <div class="destacado">
+            La <strong>Ciencia de Datos</strong> combina matemáticas, estadística, informática y conocimiento del área para extraer información, encontrar patrones y apoyar decisiones.
+          </div>
+          <p>Veremos sus fundamentos, su proceso, sus herramientas y su estrecha relación con la IA.</p>
+        </div>
+
+        <!-- PÁGINA 2: Fundamentos -->
+        <div class="pagina">
+          <h2>¿Qué es y para qué sirve?</h2>
+          <p>No es un simple reporte de cifras: busca entender <em>qué representan</em> los datos y qué relaciones hay entre sus variables. Una escuela, por ejemplo, puede cruzar calificaciones, asistencia y participación para mejorar sus estrategias.</p>
+          <ul>
+            <li>Obtener información relevante</li>
+            <li>Identificar patrones</li>
+            <li>Predecir con datos históricos</li>
+            <li>Apoyar la toma de decisiones</li>
+          </ul>
+          <div class="destacado">
+            Cuidado: que dos variables se relacionen no significa que una cause a la otra.
+          </div>
+        </div>
+
+        <!-- PÁGINA 3: Disciplinas -->
+        <div class="pagina">
+          <span class="etiqueta">Disciplinas</span>
+          <h2>Los pilares</h2>
+          <ul>
+            <li><strong>Matemáticas:</strong> el álgebra lineal representa los datos en matrices y es la base de las redes neuronales; el cálculo permite optimizar modelos.</li>
+            <li><strong>Estadística:</strong> resume datos, infiere sobre poblaciones a partir de muestras y mide la incertidumbre.</li>
+            <li><strong>Programación:</strong> Python, R y SQL automatizan el análisis.</li>
+            <li><strong>Bases de datos:</strong> datos organizados y confiables; un modelo con datos defectuosos da resultados poco confiables.</li>
+            <li><strong>Dominio y comunicación:</strong> solo el contexto dice qué significan los resultados.</li>
+          </ul>
+        </div>
+
+        <!-- PÁGINA 4: Integración -->
+        <div class="pagina">
+          <h2>Todo trabaja junto</h2>
+          <p>Así se integrarían en un sistema de IA que predice el rendimiento académico:</p>
+          <table class="tabla-datos">
+            <tr><th>Disciplina</th><th>Aplicación</th></tr>
+            <tr><td>Matemáticas</td><td>Representar variables y operar modelos</td></tr>
+            <tr><td>Estadística</td><td>Analizar calificaciones y tendencias</td></tr>
+            <tr><td>Programación</td><td>Procesar y analizar la información</td></tr>
+            <tr><td>Bases de datos</td><td>Organizar registros académicos</td></tr>
+            <tr><td>Dominio</td><td>Entender qué influye en el aprendizaje</td></tr>
+            <tr><td>Comunicación</td><td>Presentar e interpretar resultados</td></tr>
+          </table>
+        </div>
+
+        <!-- PÁGINA 5: Ciencia de Datos vs IA -->
+        <div class="pagina">
+          <span class="etiqueta">Relación con la IA</span>
+          <h2>Primas, no gemelas</h2>
+          <p>Comparten herramientas, pero no objetivos. No todo proyecto de Ciencia de Datos usa IA, ni toda IA requiere uno.</p>
+          <table class="tabla-datos">
+            <tr><th></th><th>Ciencia de Datos</th><th>IA</th></tr>
+            <tr><td>Objetivo</td><td>Obtener conocimiento de los datos</td><td>Crear sistemas que realicen tareas inteligentes</td></tr>
+            <tr><td>Resultado</td><td>Información, patrones, informes</td><td>Sistemas que clasifican, predicen o generan</td></tr>
+          </table>
+          <div class="destacado">
+            Son complementarias: una comprende la información; la otra la usa para automatizar tareas.
+          </div>
+        </div>
+
+        <!-- PÁGINA 6: Machine Learning -->
+        <div class="pagina">
+          <h2>Aprendizaje automático</h2>
+          <p>Es el puente entre ambas: algoritmos que aprenden patrones a partir de ejemplos, sin programar cada situación. Tiene tres enfoques:</p>
+          <ul>
+            <li><strong>Supervisado:</strong> datos con la respuesta correcta (clasificar imágenes).</li>
+            <li><strong>No supervisado:</strong> datos sin etiquetas para descubrir grupos (agrupar clientes).</li>
+            <li><strong>Por refuerzo:</strong> un agente aprende con recompensas (jugar videojuegos).</li>
+          </ul>
+          <div class="destacado">
+            <strong>Sobreajuste:</strong> cuando el modelo memoriza los ejemplos y pierde capacidad de generalizar. Por eso los datos se dividen en entrenamiento, validación y prueba.
+          </div>
+        </div>
+
+        <!-- PÁGINA 7: Ciclo de vida -->
+        <div class="pagina">
+          <span class="etiqueta">Proceso</span>
+          <h2>El ciclo de vida de los datos</h2>
+          <ol class="ciclo">
+            <li><strong>Definir el problema:</strong> una pregunta concreta orienta todo.</li>
+            <li><strong>Recolectar:</strong> con calidad, pertinencia y privacidad.</li>
+            <li><strong>Limpiar:</strong> errores, faltantes y duplicados.</li>
+            <li><strong>Explorar:</strong> estadísticas y visualizaciones.</li>
+            <li><strong>Modelar:</strong> regresión, clasificación, agrupamiento…</li>
+            <li><strong>Evaluar:</strong> exactitud, precisión, recall, F1.</li>
+            <li><strong>Implementar y monitorear:</strong> el trabajo no termina al desplegar.</li>
+          </ol>
+          <p>No es lineal: es iterativo, como en la metodología CRISP-DM.</p>
+        </div>
+
+        <!-- PÁGINA 8: Técnicas de análisis -->
+        <div class="pagina">
+          <h2>Cuatro tipos de análisis</h2>
+          <table class="tabla-datos">
+            <tr><th>Tipo</th><th>Pregunta</th><th>En videojuegos</th></tr>
+            <tr><td>Descriptivo</td><td>¿Qué ocurrió?</td><td>¿Cuántas horas jugaron?</td></tr>
+            <tr><td>Diagnóstico</td><td>¿Por qué ocurrió?</td><td>¿Qué baja la actividad?</td></tr>
+            <tr><td>Predictivo</td><td>¿Qué podría ocurrir?</td><td>¿Quién dejará de jugar?</td></tr>
+            <tr><td>Prescriptivo</td><td>¿Qué conviene hacer?</td><td>¿Qué cambios mejoran la experiencia?</td></tr>
+          </table>
+          <p>La minería de datos añade técnicas como clasificación, regresión, <em>clustering</em>, reglas de asociación, detección de anomalías y reducción de dimensionalidad.</p>
+        </div>
+
+        <!-- PÁGINA 9: Herramientas -->
+        <div class="pagina">
+          <span class="etiqueta">Herramientas</span>
+          <h2>La caja de herramientas</h2>
+          <table class="tabla-datos">
+            <tr><th>Etapa</th><th>Herramienta</th></tr>
+            <tr><td>Almacenar y consultar</td><td>MySQL y SQL</td></tr>
+            <tr><td>Preparar y analizar</td><td>Python, Pandas, NumPy</td></tr>
+            <tr><td>Visualizar</td><td>Matplotlib</td></tr>
+            <tr><td>Aprender de los datos</td><td>Scikit-learn</td></tr>
+            <tr><td>Presentar</td><td>Power BI</td></tr>
+            <tr><td>Versionar</td><td>Git y GitHub</td></tr>
+          </table>
+          <p>Elegir bien depende del objetivo, el volumen de datos, el costo y la seguridad, no solo de la popularidad.</p>
+        </div>
+
+        <!-- PÁGINA 10: Aplicaciones -->
+        <div class="pagina">
+          <span class="etiqueta">Aplicaciones</span>
+          <h2>Un impacto en todos los sectores</h2>
+          <div class="sectores">
+            <div class="sector"><strong>Medicina</strong>Apoyo al análisis clínico</div>
+            <div class="sector"><strong>Educación</strong>Análisis del aprendizaje</div>
+            <div class="sector"><strong>Finanzas</strong>Detección de anomalías</div>
+            <div class="sector"><strong>Comercio</strong>Recomendaciones y demanda</div>
+            <div class="sector"><strong>Industria</strong>Mantenimiento predictivo</div>
+            <div class="sector"><strong>Transporte</strong>Optimización de rutas</div>
+            <div class="sector"><strong>Entretenimiento</strong>Contenido personalizado</div>
+            <div class="sector"><strong>Agricultura</strong>Agricultura de precisión</div>
+          </div>
+          <p>En todos los casos, apoya, pero no sustituye, el criterio profesional.</p>
+        </div>
+
+        <!-- PÁGINA 11: Ética -->
+        <div class="pagina">
+          <span class="etiqueta">Ética</span>
+          <h2>Desafíos y responsabilidad</h2>
+          <ul>
+            <li><strong>Privacidad y seguridad:</strong> consentimiento, minimización de datos, anonimización y cifrado.</li>
+            <li><strong>Sesgos:</strong> datos poco representativos pueden reproducir desigualdades.</li>
+            <li><strong>Transparencia:</strong> explicar cómo se usan los datos y se llega a los resultados.</li>
+            <li><strong>Decisiones automatizadas:</strong> requieren supervisión humana.</li>
+          </ul>
+          <div class="destacado">
+            Un algoritmo no es imparcial solo por basarse en matemáticas: depende de los datos y de las decisiones humanas.
+          </div>
+        </div>
+
+        <!-- PÁGINA 12: Marco legal -->
+        <div class="pagina">
+          <h2>Marco legal y buenas prácticas</h2>
+          <p>En México, el tratamiento de datos personales se regula con la <strong>Ley Federal</strong> (particulares) y la <strong>Ley General</strong> (sujetos obligados). A nivel internacional, la UNESCO propone una IA centrada en los derechos humanos y el NIST impulsa marcos de gestión de riesgos.</p>
+          <div class="destacado">
+            La ética no es una etapa final: se incorpora en todo el ciclo de vida de los datos.
+          </div>
+          <p>Recolectar solo lo necesario, revisar sesgos, documentar procesos, mantener supervisión humana y comunicar las limitaciones.</p>
+        </div>
+
+        <!-- PÁGINA 13: Conclusión -->
+        <div class="pagina">
+          <span class="etiqueta">Conclusión</span>
+          <h2>Del dato al conocimiento</h2>
+          <p>La Ciencia de Datos transforma grandes cantidades de información en conocimiento útil. Aporta los métodos para recolectar, preparar y analizar datos, y la IA, en especial el aprendizaje automático, construye sistemas que aprenden de ellos.</p>
+          <div class="destacado">
+            Su valor no está en cuántos datos procesa, sino en interpretarlos correctamente y convertirlos en conocimiento para el desarrollo científico, tecnológico y social.
+          </div>
+          <p>Su futuro exigirá profesionales técnicos con conciencia ética.</p>
+        </div>
+
+        <!-- PÁGINA 14: Referencias -->
+        <div class="pagina">
+          <span class="etiqueta">Referencias</span>
+          <h2>Fuentes principales</h2>
+          <ol class="refs">
+            <li>National Academies of Sciences, Engineering, and Medicine. (2018). <em>Data science for undergraduates: Opportunities and options</em>. https://doi.org/10.17226/25104</li>
+            <li>UNESCO. (2021). <em>Recomendación sobre la ética de la inteligencia artificial</em>.</li>
+            <li>National Institute of Standards and Technology. (2023). <em>AI risk management framework (AI RMF 1.0)</em>. https://doi.org/10.6028/NIST.AI.100-1</li>
+            <li>IBM. (s. f.). <em>CRISP-DM help overview</em>. IBM Documentation.</li>
+            <li>Microsoft. (s. f.). <em>Machine learning lifecycle</em>. Microsoft Learn.</li>
+            <li>Amazon Web Services. (s. f.). <em>What's the difference between data science and artificial intelligence?</em></li>
+          </ol>
+          <p style="font-size:0.74em;">Basado en el trabajo completo de Hernández Morales y Morales Rodríguez (UNAM).</p>
+        </div>
+
+        <!-- CONTRAPORTADA -->
+        <div class="pagina contra-revista" data-density="hard">
+          <div class="logo-mark">IA</div>
+          <h2>Fin del artículo</h2>
+          <p>Gracias por leer la Revista IA</p>
+          <a href="../index.html#articulos" class="btn btn-ghost">← Volver a la revista</a>
+        </div>
+
+      </div>
+
+      <button class="lector-flecha next" aria-label="Página siguiente">›</button>
+    </div>
+     <div data-contenido="articulo-4"></div>
+  </main>
+
+  <footer class="footer">
+    <div class="contenedor">
+      <div class="footer-grid">
+        <div>
+          <a href="../index.html" class="logo">
+            <span class="logo-mark">IA</span>
+            Revista<span>IA</span>
+          </a>
+          <p style="margin-top: 0.75rem;">Revista digital con artículos escritos por estudiantes sobre temas de Inteligencia Artificial.</p>
+        </div>
+        <ul class="footer-links">
+          <li><a href="../index.html">Inicio</a></li>
+          <li><a href="../index.html#articulos">Artículos</a></li>
+          <li><a href="../index.html#nosotros">Nosotros</a></li>
+        </ul>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span id="anio"></span> Revista IA — Trabajo grupal</span>
+        <span>Hecho con HTML, CSS y JS</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/vendor/page-flip.browser.min.js"></script>
+  <script src="../js/lectura.js"></script>
+  <script type="module" src="../js/calificaciones.js"></script>
+</body>
+</html>
