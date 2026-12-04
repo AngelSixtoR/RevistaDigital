@@ -13,7 +13,7 @@ El proyecto concluyó con una **revista digital pública** sobre Inteligencia Ar
 
 La difusión combinó **un video en TikTok** (según lo especificado) y el **boca a boca entre compañeros de la carrera y de otras carreras**, lo que se refleja en el peso del tráfico directo y de Instagram en la analítica.
 
-> **Nota sobre los datos:** las cifras de Google Analytics corresponden a la captura del **4 de diciembre de 2026**, con periodo **6 de noviembre – 3 de diciembre de 2026**. Las cifras de calificaciones se consultaron directamente a Supabase el **4 de diciembre de 2026**. Los datos de TikTok se completarán más adelante (marcados como `[POR COMPLETAR]`).
+> **Nota sobre los datos:** las cifras de Google Analytics corresponden a la captura del **4 de diciembre de 2026**, con periodo **6 de noviembre – 3 de diciembre de 2026**. Las cifras de calificaciones se consultaron directamente a Supabase el **4 de diciembre de 2026**. Los datos de TikTok se completarán más adelante.
 
 ---
 
@@ -29,7 +29,7 @@ La difusión combinó **un video en TikTok** (según lo especificado) y el **boc
 | Calificaciones (revista + artículos) | Activas con Supabase |
 | Documentación técnica (`README.md`) | Disponible |
 | Documentación de proceso (`docs/`) | Este conjunto de 3 documentos |
-| Promoción en TikTok | [POR COMPLETAR] |
+| Promoción en TikTok | Publicado |
 
 **URL del sitio:** [POR COMPLETAR: enlace de GitHub Pages]
 **Repositorio:** [POR COMPLETAR: enlace del repositorio]
@@ -101,21 +101,7 @@ Periodo: **6 de noviembre – 3 de diciembre de 2026** (últimos 28 días al mom
 
 **Lectura:** Instagram es la red que más sesiones aportó (86), seguida de GitHub (18, probablemente revisiones del propio equipo y visitas desde el repositorio). El resto de redes aporta volúmenes menores.
 
-### 3.5 Geografía (usuarios por ciudad)
-
-| Ciudad | Usuarios activos |
-|---|---:|
-| Madrid | 109 |
-| Nezahualcóyotl | 47 |
-| Tlaquepaque | 15 |
-| Ciudad López Mateos | 13 |
-| Ciudad Nezahualcóyotl | 8 |
-| Piedras Negras | 7 |
-| Estado de México | 6 |
-
-**Lectura:** la audiencia se concentra en **México** (Nezahualcóyotl, Tlaquepaque, Ciudad López Mateos, Piedras Negras y Estado de México), lo que coincide con la difusión entre compañeros. La aparición de **Madrid** como primera ciudad puede deberse a una red compartida, VPN o a una persona que difundió el enlace desde España; conviene contrastarlo con la fuente de tráfico antes de sacar conclusiones.
-
-### 3.6 Idioma 
+### 3.5 Idioma 
 
 - **Idioma:** los 238 usuarios activos se agrupan bajo "All Users"; el contenido está íntegramente en español.
 
@@ -182,23 +168,21 @@ Como se definió en la planificación, se creó **una cuenta** y se publicó **u
 
 | Dato | Valor |
 |---|---|
-| Cuenta | [POR COMPLETAR: @usuario] |
-| Enlace del video | [POR COMPLETAR] |
-| Fecha de publicación | [POR COMPLETAR] |
-| Duración | [POR COMPLETAR] |
-| Contenido del video | [POR COMPLETAR: guion/resumen] |
+| Cuenta | @rodrigodubz |
+| Enlace del video | https://www.tiktok.com/@rodrigodubz/video/7712994670414007604?_r=1&_t=ZS-9Blb2BcsTHp |
+| Fecha de publicación | 27/11/2026 |
+| Duración | 30seg |
+| Contenido del video | Promocion RevistaIA |
 
 ### 5.2 Métricas de TikTok
 
 | Métrica | Valor |
 |---|---|
-| Reproducciones / vistas | [POR COMPLETAR] |
-| "Me gusta" | [POR COMPLETAR] |
-| Comentarios | [POR COMPLETAR] |
-| Veces compartido | [POR COMPLETAR] |
-| Visitas al perfil | [POR COMPLETAR] |
-| Clics al enlace del sitio | [POR COMPLETAR] |
-| Tiempo medio de visualización | [POR COMPLETAR] |
+| Reproducciones / vistas | 1169 |
+| "Me gusta" | 110 |
+| Comentarios | 11 |
+| Veces compartido | 56 |
+
 
 ### 5.3 Difusión entre la comunidad estudiantil
 

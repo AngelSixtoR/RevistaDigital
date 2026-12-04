@@ -231,15 +231,15 @@ Revista IA
 
 ### 8.1 Fases previstas
 
-| Fase | Actividades | Entregable | Fechas |
+| Fase | Actividades | Entregable |  |
 |---|---|---|---|
-| 0. Planificación | Lluvia de ideas, elección de formato, selección de tecnologías, definición de alcance | Este documento | [POR COMPLETAR] |
-| 1. Prototipo | Maqueta del sitio y del lector, primer despliegue en Pages | URL de prueba | [POR COMPLETAR] |
-| 2. Contenido | Redacción/adaptación de artículos e infografías por equipo | Artículos HTML | [POR COMPLETAR] |
-| 3. Integración | Revisión de PRs, catálogo de tarjetas, estilos comunes | Sitio integrado | [POR COMPLETAR] |
-| 4. Analítica y calificaciones | GTM/GA4, Supabase y componente de estrellas | Medición y votos activos | [POR COMPLETAR] |
-| 5. QA | Pruebas de lectura, móvil, enlaces, ajuste de páginas | Sitio estable | [POR COMPLETAR] |
-| 6. Promoción | Video de TikTok y difusión | Publicación y alcance | [POR COMPLETAR] |
+| 0. Planificación | Lluvia de ideas, elección de formato, selección de tecnologías, definición de alcance | Este documento |
+| 1. Prototipo | Maqueta del sitio y del lector, primer despliegue en Pages | URL de prueba | 
+| 2. Contenido | Redacción/adaptación de artículos e infografías por equipo | Artículos HTML | 
+| 3. Integración | Revisión de PRs, catálogo de tarjetas, estilos comunes | Sitio integrado |
+| 4. Analítica y calificaciones | GTM/GA4, Supabase y componente de estrellas | Medición y votos activos |
+| 5. QA | Pruebas de lectura, móvil, enlaces, ajuste de páginas | Sitio estable |
+| 6. Promoción | Video de TikTok y difusión | Publicación y alcance |
 
 ### 8.2 Roles
 
@@ -256,7 +256,7 @@ Revista IA
 ### 8.3 Herramientas de trabajo
 
 - **Repositorio:** GitHub (`RevistaDigital`), rama principal `main`.
-- **Comunicación:** **[POR COMPLETAR: WhatsApp / Discord / Teams / etc.]**.
+- **Comunicación:** WhatsApp.
 - **Edición:** cualquier editor de texto; sin entorno de *build*.
 - **Pruebas locales:** abrir `index.html` o servir con `python -m http.server`.
 - **Documentación:** este directorio `docs/` y el `README.md`.
@@ -269,7 +269,7 @@ Revista IA
 2. **Difusión directa:** compartir el enlace entre compañeros de la carrera y de **otras carreras** (grupos, chat y recomendación personal).
 3. **Enlaces medibles:** usar la analítica para distinguir el tráfico proveniente de TikTok, redes y accesos directos.
 
-> Cuenta de TikTok: **[POR COMPLETAR: @usuario]** · Video: **[POR COMPLETAR: enlace]**.
+> Cuenta de TikTok: **@rodrigodubz** · Video: **https://www.tiktok.com/@rodrigodubz/video/7712994670414007604?_r=1&_t=ZS-9Blb2BcsTHp**.
 
 ---
 
@@ -316,12 +316,11 @@ El proyecto se consideraba terminado cuando, además:
 
 | Métrica | Fuente | Meta inicial |
 |---|---|---|
-| Usuarios activos | GA4 | [POR COMPLETAR] |
-| Sesiones / eventos | GA4 | [POR COMPLETAR] |
-| Artículos más leídos | GA4 (páginas) | [POR COMPLETAR] |
-| Calificaciones registradas | Supabase | [POR COMPLETAR] |
+| Usuarios | GA4 | 200 |
+| Sesiones / eventos | GA4 | 1000 |
+| Calificaciones registradas | Supabase | 100 |
 | Promedio de calificación | Supabase | ≥ 4.0 / 5 |
-| Vistas del video | TikTok | [POR COMPLETAR] |
+| Vistas del video | TikTok | 1000 |
 
 > Los resultados reales se documentan en [`03-despues-del-proyecto.md`](03-despues-del-proyecto.md).
 

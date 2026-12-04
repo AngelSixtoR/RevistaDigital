@@ -25,9 +25,8 @@ El resultado de esta fase fue un sitio estático con **12 artículos**, **10 inf
 | 3 | Analítica con GTM + GA4 | Medición de tráfico activa |
 | 4 | Supabase + calificaciones | Votos persistentes por artículo |
 | 5 | QA: lector, móvil, enlaces, ajuste | Correcciones y auditorías |
-| 6 | Promoción (TikTok y difusión) | [POR COMPLETAR] |
+| 6 | Promoción (TikTok y difusión) | Enlace de video en tiktok
 
-> Fechas exactas de cada fase: **[POR COMPLETAR]**.
 
 ---
 
@@ -373,7 +372,6 @@ Para sostener la calidad con muchos archivos se crearon verificaciones con Chrom
 | Flechas | Que los botones invoquen el cambio de página | Funcional |
 | Errores JS | Errores de ejecución en el lector | Sin errores |
 
-> Nota técnica: en pruebas automatizadas con Chrome *headless* conviene simular el móvil dentro de un iframe de tamaño fijo, porque `--window-size` tiene un ancho mínimo (~500 px) que falsea las capturas a 390 px.
 
 ---
 
