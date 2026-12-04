@@ -1,5 +1,7 @@
 # 01 · Antes del proyecto — Planificación y definición
 
+Este documento abre la documentación del proyecto **Revista IA**, una revista digital sobre Inteligencia Artificial desarrollada como trabajo grupal y publicada en GitHub Pages desde el repositorio [RevistaDigital](https://github.com/AngelSixtoR/RevistaDigital) (https://github.com/AngelSixtoR/RevistaDigital). A continuación se presenta la documentación completa del proyecto: primero la planificación (este documento), después la ejecución y, por último, los resultados.
+
 > **Fase:** planificación (previa al desarrollo).
 > **Objetivo de este documento:** dejar constancia de cómo se originó el proyecto, qué opciones se evaluaron, con qué tecnologías se decidió trabajar y por qué, así como el alcance, el plan de trabajo y los criterios de aceptación acordados por el equipo antes de escribir la primera línea de código.
 >

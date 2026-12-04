@@ -11,11 +11,14 @@ Cada artículo se lee como una **revista que se abre y cambia de página** (efec
 ├── css/
 │   ├── styles.css                # Estilos globales (tema, navbar, tarjetas, carrusel)
 │   ├── revista.css               # Lector: páginas, portada, controles de volteo
+│   ├── calificaciones.css        # Estilos del componente de calificaciones
 │   └── photoswipe.css            # Estilos del visor de infografías
 ├── js/
 │   ├── main.js                   # Menú móvil, año dinámico y pintado de tarjetas
 │   ├── articulos.js              # Catálogo de artículos (array que genera las cards)
 │   ├── lectura.js                # Inicializa la revista (volteo, contador, flechas)
+│   ├── calificaciones.js         # Monta las estrellas y guarda votos en Supabase
+│   ├── supabase-config.js        # URL, clave publicable y modo (supabase/demo)
 │   ├── infografias.js            # Carrusel + visor con zoom (PhotoSwipe)
 │   └── vendor/
 │       ├── page-flip.browser.min.js      # Volteo de páginas (MIT, incluida)
@@ -148,6 +151,82 @@ Reglas del equipo:
 3. No hace falta tocar JS ni CSS: flechas, puntos y el visor con zoom se adaptan solos.
 
 > Consejo: los SVG grandes (>2 MB) tardan en cargar; se usan con `loading="lazy"` para no bloquear el resto de la página.
+
+## Cómo integrar el componente de calificaciones
+
+El componente muestra **5 estrellas, el promedio y el total de calificaciones** y guarda un voto por usuario en **Supabase** (autenticación anónima, sin backend propio). Se monta automáticamente en cada elemento `[data-contenido]` de la página.
+
+**Archivos implicados**
+
+- `css/calificaciones.css` — estilos del componente.
+- `js/calificaciones.js` — lógica: consulta, promedio, estrellas y guardado.
+- `js/supabase-config.js` — URL, clave publicable y modo (`supabase` o `demo`).
+
+### Pasos para un artículo
+
+1. Agrega la hoja de estilos después de `revista.css`, en el `<head>`:
+
+   ```html
+   <link rel="stylesheet" href="../css/revista.css">
+   <link rel="stylesheet" href="../css/calificaciones.css">
+   ```
+
+2. Coloca el contenedor donde quieras que aparezca (por ejemplo, al final del artículo, antes de cerrar `</main>`):
+
+   ```html
+   <div data-contenido="articulo-N"></div>
+   ```
+
+   El `slug` (`articulo-N`) debe coincidir con el de la tabla `contenidos` en Supabase.
+
+3. Carga el script como módulo, después de `lectura.js`:
+
+   ```html
+   <script src="../js/lectura.js"></script>
+   <script type="module" src="../js/calificaciones.js"></script>
+   ```
+
+4. **Registra el slug en Supabase** (ver más abajo). Si el `slug` no existe en `contenidos`, el componente no podrá cargar promedio ni votos.
+
+> En `index.html` (que está en la raíz) las rutas van **sin** `../` y el contenedor de la revista usa `data-contenido="revista"`.
+
+### Personalización opcional
+
+El contenedor acepta dos atributos para cambiar los textos:
+
+```html
+<div data-contenido="articulo-N"
+     data-titulo="¿Qué te pareció este artículo?"
+     data-subtitulo="Tu opinión nos ayuda a mejorar"></div>
+```
+
+- `data-titulo`: encabezado del componente.
+- `data-subtitulo`: texto de apoyo.
+
+### Configuración de Supabase
+
+`js/supabase-config.js` contiene:
+
+```js
+export const MODO = 'supabase'; // 'supabase' para guardar de verdad; 'demo' para probar sin conexión
+export const SUPABASE_URL = 'https://<proyecto>.supabase.co';
+export const SUPABASE_PUBLISHABLE_KEY = '<clave-publicable>';
+```
+
+Requisitos en el proyecto de Supabase:
+
+1. **Tabla `contenidos`** con `id` y `slug` (por ejemplo `revista`, `articulo-2`, `articulo-9`).
+2. **Tabla `calificaciones`** con `contenido_id`, `usuario_id`, `puntuacion` (1–5) y una restricción `unique (contenido_id, usuario_id)`.
+3. **Anonymous Sign-Ins** habilitado en Auth.
+4. **RLS** que permita leer a todos e insertar/actualizar solo al usuario autenticado (`usuario_id = auth.uid()`).
+
+El componente usa *upsert* (un voto por usuario y contenido), pagina las consultas de 1000 en 1000 y, si existe un voto previo, muestra "Actualizar calificación". Con `MODO = 'demo'` funciona con datos en memoria (útil para pruebas sin Supabase).
+
+### Comprobar que funciona
+
+- Al abrir el artículo debe verse el encabezado, las estrellas y la línea `★ promedio / 5 · N calificaciones`.
+- Al elegir estrellas y pulsar **Enviar calificación** debe aparecer "¡Gracias! Tu calificación se guardó correctamente." y actualizarse el total.
+- Si sale "No se pudieron cargar las calificaciones", revisa la consola: normalmente falta el `slug` en `contenidos`, la clave/URL o las políticas RLS.
 
 ## Despliegue en GitHub Pages
 
