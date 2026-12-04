@@ -26,9 +26,23 @@ Cada artículo se lee como una **revista que se abre y cambia de página** (efec
 │   └── articulo-*.html           # Artículos del equipo
 ├── infografias/                  # SVG de infografías (se muestran en el carrusel)
 ├── assets/img/                   # Imágenes y logo
+├── docs/                         # Documentación del proyecto (antes, durante y después)
+│   ├── 01-antes-del-proyecto.md
+│   ├── 02-durante-el-proyecto.md
+│   └── 03-despues-del-proyecto.md
 ├── .nojekyll                     # Evita el procesamiento de Jekyll en GitHub Pages
-└── README.md
+└── README.md                     # Esta guía técnica
 ```
+
+## Documentación del proyecto
+
+Además de esta guía técnica, el repositorio incluye la documentación del proceso en la carpeta [`docs/`](docs/):
+
+- [`docs/01-antes-del-proyecto.md`](docs/01-antes-del-proyecto.md) — planificación: origen de la idea, selección de tecnologías (y por qué), alcance, roles y criterios de aceptación.
+- [`docs/02-durante-el-proyecto.md`](docs/02-durante-el-proyecto.md) — ejecución: prototipo, estandarización, flujo de PRs, integración de Google Analytics y Supabase, y control de calidad.
+- [`docs/03-despues-del-proyecto.md`](docs/03-despues-del-proyecto.md) — resultados: métricas de GA4, calificaciones, promoción en TikTok y conclusiones.
+
+> Este `README.md` es la referencia para **trabajar** en el repositorio; los documentos de `docs/` explican **cómo se planeó, construyó y evaluó** el proyecto.
 
 ## Cómo crear tu artículo (para el equipo)
 
